@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c2f"><meta name="description" content="KOLA 237 - Le marché camerounais dans votre poche">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>KOLA 237 — Le marché camerounais dans votre poche</title>
+</head>
+<body>
+<header><div class="brand">🥥 KOLA <span>237</span></div><button id="lang">EN</button></header>
+<main>
+<section class="hero"><p class="eyebrow">LE MARCHÉ CAMEROUNAIS DANS VOTRE POCHE</p><h1>Achetez, vendez et trouvez des services près de chez vous.</h1><p>Découvrez les annonces partout au Cameroun.</p></section>
+<section class="tools"><input id="search" placeholder="Rechercher un produit ou un service…"><select id="filter"><option value="">Toutes les catégories</option><option>Immobilier</option><option>Véhicules</option><option>Téléphones</option><option>Mode</option><option>Maison</option><option>Services</option><option>Emploi</option><option>Autres</option></select></section>
+<div class="section-head"><h2>Annonces récentes</h2><button id="openForm" class="primary">＋ Publier une annonce</button></div>
+<section id="listings" class="grid"></section>
+<section id="formPanel" class="panel hidden"><div class="section-head"><h2>Publier une annonce</h2><button id="closeForm" aria-label="Fermer">✕</button></div>
+<form id="adForm">
+<label>Titre de l’annonce<input name="title" required maxlength="70" placeholder="Ex. Vente d'un téléphone Samsung"></label>
+<label>Catégorie<select name="category" required><option value="">Choisir</option><option>Immobilier</option><option>Véhicules</option><option>Téléphones</option><option>Mode</option><option>Maison</option><option>Services</option><option>Emploi</option><option>Autres</option></select></label>
+<label>Description<textarea name="description" required rows="4" maxlength="1000" placeholder="Décrivez votre annonce…"></textarea></label>
+<div class="two"><label>Prix<input name="price" type="number" min="0" placeholder="Ex. 50000"></label><label>Devise<select name="currency"><option>FCFA</option><option>EUR</option><option>USD</option></select></label></div>
+<label>Ville<input name="city" required placeholder="Ex. Mbouda"></label>
+<label>Téléphone<input name="phone" required type="tel" placeholder="Ex. 6XXXXXXXX"></label>
+<button class="primary" type="submit">Enregistrer sur cet appareil</button>
+<p class="hint">Prototype de test : l’annonce est enregistrée uniquement dans ce navigateur. Elle n’est pas encore visible par les autres utilisateurs.</p>
+</form></section>
+</main><footer>KOLA 237 · Prototype de démonstration · Cameroun</footer>
+<script src="app.js"></script><script>if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{});</script>
+</body></html>
